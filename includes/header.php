@@ -16,6 +16,9 @@
 <?php if (($page ?? '') === 'documentation'): ?>
     <link rel="stylesheet" href="assets/css/documentation.css">
 <?php endif; ?>
+<?php if (($page ?? '') === 'contact'): ?>
+    <link rel="stylesheet" href="assets/css/contact.css">
+<?php endif; ?>
 </head>
 <body>
 <div class="site-frame">

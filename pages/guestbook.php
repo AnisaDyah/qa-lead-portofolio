@@ -21,7 +21,31 @@ $reviewCount = count($activeReviews);
     <label class="form-field"><span>Job title / position <i>*</i></span><input name="position" maxlength="100" placeholder="e.g. Project Manager" required></label>
     <label class="form-field"><span>Company</span><input name="company" maxlength="120" placeholder="e.g. PT. ITPI Technology"></label>
     <label class="form-field"><span>Relationship <i>*</i></span><select name="relationship" required><option>Colleague</option><option>Manager / Supervisor</option><option>Client</option><option>Project Collaborator</option><option>Recruiter</option><option>Other</option></select></label>
-    <fieldset class="rating-field"><legend>Rating <i>*</i></legend><div class="rating-control" role="radiogroup" aria-label="Choose a rating"><button type="button" class="rating-star is-selected" data-rating="1" aria-label="1 star">★</button><button type="button" class="rating-star is-selected" data-rating="2" aria-label="2 stars">★</button><button type="button" class="rating-star is-selected" data-rating="3" aria-label="3 stars">★</button><button type="button" class="rating-star is-selected" data-rating="4" aria-label="4 stars">★</button><button type="button" class="rating-star is-selected" data-rating="5" aria-label="5 stars">★</button><span class="rating-value" id="rating-value">5 / 5</span></div><input type="hidden" name="rating" id="rating-input" value="5"></fieldset>
+    <!-- <fieldset class="rating-field"><legend>Rating <i>*</i></legend><div class="rating-control" role="radiogroup" aria-label="Choose a rating"><button type="button" class="rating-star is-selected" data-rating="1" aria-label="1 star">★</button><button type="button" class="rating-star is-selected" data-rating="2" aria-label="2 stars">★</button><button type="button" class="rating-star is-selected" data-rating="3" aria-label="3 stars">★</button><button type="button" class="rating-star is-selected" data-rating="4" aria-label="4 stars">★</button><button type="button" class="rating-star is-selected" data-rating="5" aria-label="5 stars">★</button><span class="rating-value" id="rating-value">5 / 5</span></div><input type="hidden" name="rating" id="rating-input" value="5"></fieldset> -->
+<fieldset class="rating-field">
+    <legend>Rating <i>*</i></legend>
+
+    <div class="rating-control">
+        <?php for ($i = 1; $i <= 5; $i++): ?>
+            <button
+                type="button"
+                class="rating-star"
+                data-rating="<?= $i ?>"
+                aria-label="<?= $i ?> stars"
+                aria-pressed="<?= $i === 5 ? 'true' : 'false' ?>"
+            >★</button>
+        <?php endfor; ?>
+
+        <span class="rating-value" id="rating-value">5 / 5</span>
+    </div>
+
+    <input
+        type="hidden"
+        name="rating"
+        id="rating-input"
+        value="5"
+    >
+</fieldset>
     <label class="form-field"><span>Your review <i>*</i></span><textarea name="review" rows="5" maxlength="1200" placeholder="Share your experience working with Anisa…&#10;(e.g. collaboration, work quality, communication, etc.)" required></textarea></label>
     <label class="form-field"><span>LinkedIn profile <small>(optional)</small></span><input type="url" name="linkedin" maxlength="300" placeholder="https://linkedin.com/in/…"></label>
     <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p><button class="guestbook-submit" type="submit"><span>Submit review</span><span aria-hidden="true">→</span></button><p class="form-note">Your review will appear on this page immediately after submission.</p>
