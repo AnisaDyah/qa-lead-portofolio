@@ -1,0 +1,195 @@
+{
+    "technical_groups": [
+        {
+            "title": "Manual Testing",
+            "description": "Execute and validate functional business scenarios across the SDLC, including SIT, UAT, and production readiness.",
+            "icon": "clipboard",
+            "tags": [
+                {
+                    "label": "Functional Testing"
+                },
+                {
+                    "label": "Regression Testing"
+                },
+                {
+                    "label": "Smoke Testing"
+                },
+                {
+                    "label": "SIT"
+                },
+                {
+                    "label": "UAT"
+                },
+                {
+                    "label": "Exploratory Testing"
+                }
+            ]
+        },
+        {
+            "title": "Automation Testing",
+            "description": "Build and maintain automated tests to improve testing efficiency, repeatability, and coverage.",
+            "icon": "code",
+            "tags": [
+                {
+                    "label": "Katalon Studio",
+                    "logo": "katalon"
+                },
+                {
+                    "label": "Test Automation"
+                },
+                {
+                    "label": "Test Scripting"
+                },
+                {
+                    "label": "Newman"
+                }
+            ]
+        },
+        {
+            "title": "API & Integration Testing",
+            "description": "Validate API functionality, data exchange, and end-to-end integration between systems.",
+            "icon": "api",
+            "tags": [
+                {
+                    "label": "Postman",
+                    "logo": "postman"
+                },
+                {
+                    "label": "REST API"
+                },
+                {
+                    "label": "JSON"
+                },
+                {
+                    "label": "ESB Integration"
+                },
+                {
+                    "label": "API Validation"
+                }
+            ]
+        },
+        {
+            "title": "Performance Testing",
+            "description": "Assess system performance, stability, and scalability under different load conditions.",
+            "icon": "gauge",
+            "tags": [
+                {
+                    "label": "Apache JMeter",
+                    "logo": "apachejmeter"
+                },
+                {
+                    "label": "Load Testing"
+                },
+                {
+                    "label": "Stress Testing"
+                },
+                {
+                    "label": "Response Time Analysis"
+                }
+            ]
+        },
+        {
+            "title": "Database & Data Validation",
+            "description": "Validate data accuracy, consistency, and integrity across applications, services, and databases.",
+            "icon": "database",
+            "tags": [
+                {
+                    "label": "PostgreSQL",
+                    "logo": "postgresql"
+                },
+                {
+                    "label": "SQL Server",
+                    "logo": "microsoftsqlserver"
+                },
+                {
+                    "label": "Oracle",
+                    "logo": "oracle"
+                },
+                {
+                    "label": "SQL"
+                },
+                {
+                    "label": "Test Data Preparation"
+                },
+                {
+                    "label": "Data Validation"
+                }
+            ]
+        },
+        {
+            "title": "Programming & Development",
+            "description": "Development foundations supporting test automation, data handling, troubleshooting, and system analysis.",
+            "icon": "brackets",
+            "tags": [
+                {
+                    "label": "PHP",
+                    "logo": "php"
+                },
+                {
+                    "label": ".NET",
+                    "logo": "dotnet"
+                },
+                {
+                    "label": "JavaScript",
+                    "logo": "javascript"
+                },
+                {
+                    "label": "HTML",
+                    "logo": "html5"
+                },
+                {
+                    "label": "CSS",
+                    "logo": "css3"
+                },
+                {
+                    "label": "Git",
+                    "logo": "git"
+                },
+                {
+                    "label": "CI/CD"
+                }
+            ]
+        }
+    ],
+    "platforms": [
+        {
+            "name": "Temenos T24",
+            "detail": "R10 & R24",
+            "logo": null,
+            "mark": "T24"
+        },
+        {
+            "name": "Core Banking",
+            "detail": "Systems",
+            "logo": null,
+            "mark": "CB"
+        },
+        {
+            "name": "SAP",
+            "detail": "Integration",
+            "logo": "sap",
+            "mark": "SAP"
+        },
+        {
+            "name": "Enterprise Service Bus",
+            "detail": "(ESB)",
+            "logo": null,
+            "mark": "ESB"
+        }
+    ],
+    "logo_colors": {
+        "katalon": "22B573",
+        "postman": "FF6C37",
+        "apachejmeter": "D22128",
+        "postgresql": "4169E1",
+        "microsoftsqlserver": "CC2927",
+        "oracle": "F80000",
+        "php": "777BB4",
+        "dotnet": "512BD4",
+        "javascript": "F7DF1E",
+        "html5": "E34F26",
+        "css3": "1572B6",
+        "git": "F05032",
+        "sap": "0FA6E8"
+    }
+}

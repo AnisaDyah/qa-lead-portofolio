@@ -13,8 +13,8 @@ if (!is_array($documentationItems)) {
 };
 ?>
         <section class="documentation-intro">
-            <p class="documentation-eyebrow">Workspace / Documentation</p>
-            <h1>Making quality<br><span>visible and traceable.</span></h1>
+            <p class="eyebrow">Workspace / Documentation</p>
+            <h1>Documentation<br><span>and Deliverables</span></h1>
             <p class="documentation-lead">Examples of documentation used to plan, execute, monitor, and communicate testing.</p>
         </section>
 

@@ -15,7 +15,7 @@
 
 <section class="page-intro">
     <p class="eyebrow">CAREER / EXPERIENCE</p>
-    <h1>Experience across<br><span>the delivery lifecycle.</span></h1>
+    <h1>Work <span>Experience</span></h1>
     <p class="lead">From building applications and translating requirements to coordinating testing and quality activities.</p>
 </section>
 

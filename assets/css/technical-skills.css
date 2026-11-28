@@ -6,7 +6,7 @@
 
 .tech-hero {
     display: grid;
-    grid-template-columns: 150px minmax(0, 1fr) minmax(250px, .72fr);
+    grid-template-columns: minmax(0, 1fr);
     align-items: center;
     gap: 34px;
     padding: 4px 0 38px;
@@ -55,8 +55,8 @@
 }
 
 .tech-hero-description {
-    max-width: 360px;
-    justify-self: end;
+    max-width: 500px;
+    justify-self: start;
     margin: 0;
     color: #5e5a54;
     font-size: 14px;

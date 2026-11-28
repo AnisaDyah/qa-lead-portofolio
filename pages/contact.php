@@ -1,5 +1,5 @@
 <section class="page-intro contact-intro">
-  <p class="eyebrow">CONTACT / GET IN TOUCH</p>
+  <p class="eyebrow">CONTACT</p>
   <h1>Let's make software<br><span>work better.</span></h1>
   <p class="lead">Interested in discussing QA leadership, software quality, testing strategy, or engineering opportunities? I'd be happy to connect.</p>
 </section>

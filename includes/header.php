@@ -19,6 +19,9 @@
 <?php if (($page ?? '') === 'contact'): ?>
     <link rel="stylesheet" href="assets/css/contact.css">
 <?php endif; ?>
+<?php if (($page ?? '') === 'guestbook'): ?>
+    <link rel="stylesheet" href="assets/css/guestbook.css">
+<?php endif; ?>
 </head>
 <body>
 <div class="site-frame">

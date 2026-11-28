@@ -264,3 +264,28 @@
     .management-competency-grid { grid-template-columns: 1fr; }
     .management-competency h3, .management-competency > p { min-height: 0; }
 }
+
+/* Odd stages: 01 Preparation, 03 Development, 05 Review */
+.qa-workflow-step:nth-of-type(odd) .qa-step-content:last-child {
+    justify-content: flex-start;
+}
+
+/* Even stages: 02 Design, 04 Testing, 06 Release */
+.qa-workflow-step:nth-of-type(even) .qa-step-content:first-child {
+    justify-content: flex-end;
+}
+
+/* Connect Key Outputs to the stage card */
+.qa-step-doc {
+    margin-top: 8px;
+    position: relative;
+}
+
+.qa-step-doc::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: -9px;
+    height: 8px;
+    border-left: 1px solid #9aa4b5;
+}

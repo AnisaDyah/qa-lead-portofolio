@@ -32,8 +32,8 @@ if (!function_exists('project_page_escape')) {
 <section class="projects-page">
     <header class="projects-hero">
         <div class="projects-hero-copy">
-            <div class="projects-eyebrow"><span></span> PROJECTS</div>
-            <h1>Project Experience</h1>
+            <div class="eyebrow"><span></span> WORKSPACE / PROJECTS</div>
+            <h1>Project <span>Experience</span></h1>
             <p>A collection of projects across software development, system analysis, and quality assurance.</p>
         </div>
         <div class="projects-highlights">

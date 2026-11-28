@@ -13,7 +13,7 @@
 
 <link rel="stylesheet" href="assets/css/management.css">
 <div class="page-intro management-intro">
-    <div class="eyebrow">LEADERSHIP &amp; DELIVERY</div>
+    <div class="eyebrow">WORKSPACE / MANAGEMENT</div>
     <h1>Management<br><span>And Leadership</span></h1>
     <p class="lead">How I lead, organize, and ensure quality in software development through effective QA management, team coordination, and continuous improvement.</p>
 </div>

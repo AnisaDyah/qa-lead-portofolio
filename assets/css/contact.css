@@ -14,4 +14,16 @@
 .contact-submit{width:100%;border:1px solid var(--ink);background:var(--ink);color:var(--paper);padding:14px 17px;display:flex;justify-content:space-between;font:800 11px "DM Sans",Arial,sans-serif;cursor:pointer}
 .contact-form-status{min-height:20px;margin:0;font-size:12px}
 .contact-honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+/* Match Guestbook section label styling */
+.contact-details > .eyebrow,
+.contact-form-panel > .eyebrow {
+    font-family: "DM Sans", Arial, sans-serif;
+    line-height: 1.4;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+    color: #8995aa;
+}
 @media(max-width:680px){.contact-editorial{display:block}.contact-form-panel{margin-top:42px;padding:26px 22px}}
