@@ -69,8 +69,15 @@ $aboutStats = [
     </section>
 <section class="about-bio editorial-rule">
   <figure class="portrait">
-    <div class="portrait-placeholder"><span>QA</span><small>YOUR PROFESSIONAL PORTRAIT</small></div>
-    <figcaption><span> <?= e(strtoupper($name)) ?> </span><span>BASED IN JAKARTA-INDONESIA</span></figcaption>
+    <div class="portrait-placeholder">
+        <!-- <span>QA</span><small>YOUR PROFESSIONAL PORTRAIT</small> -->
+         <img
+                    src="assets/images/profile.JPG"
+                    alt="Anisa"
+                    loading="lazy"
+        >
+    </div>
+    <figcaption><span> <?= e(strtoupper($name)) ?> </span><span>BASED IN JAKARTA - INDONESIA</span></figcaption>
   </figure>
   <div class="bio-copy">
     <h2>A little about my work</h2>
