@@ -2,7 +2,7 @@
     "technical_groups": [
         {
             "title": "Manual Testing",
-            "description": "Execute and validate functional business scenarios across the SDLC, including SIT, UAT, and production readiness.",
+            "description": "Execute and validate functional business scenarios across the SDLC, including SIT, UAT, and Post-Go-Live Support.",
             "icon": "clipboard",
             "tags": [
                 {
@@ -15,33 +15,47 @@
                     "label": "Smoke Testing"
                 },
                 {
+                    "label": "Sanity Testing"
+                },
+                {
                     "label": "SIT"
                 },
                 {
                     "label": "UAT"
                 },
                 {
-                    "label": "Exploratory Testing"
+                    "label": "End-to-End (E2E) Testing"
+                }
+                ,
+                {
+                    "label": "Defect Triage / Root Cause Analysis"
                 }
             ]
         },
         {
             "title": "Automation Testing",
             "description": "Build and maintain automated tests to improve testing efficiency, repeatability, and coverage.",
-            "icon": "code",
+            "icon": "gear",
             "tags": [
                 {
                     "label": "Katalon Studio",
-                    "logo": "katalon"
+                    "logo": "katalon",
+                    "mark": "K"
                 },
                 {
-                    "label": "Test Automation"
+                    "label": "Web Automation",
+                    "logo": "Web",
+                    "mark": "W"
                 },
                 {
-                    "label": "Test Scripting"
+                    "label": "Groovy",
+                    "logo": "Groovy",
+                    "mark": "G"
                 },
                 {
-                    "label": "Newman"
+                    "label": "Data-Driven Testing",
+                    "logo": "DDT",
+                    "mark": "D"
                 }
             ]
         },
@@ -52,39 +66,84 @@
             "tags": [
                 {
                     "label": "Postman",
-                    "logo": "postman"
+                    "logo": "postman",
+                    "mark": "P"
                 },
                 {
-                    "label": "REST API"
+                    "label": "Newman",
+                    "logo": "postman",
+                    "mark": "N"
                 },
                 {
-                    "label": "JSON"
+                    "label": "REST API",
+                    "mark": "API"
                 },
                 {
-                    "label": "ESB Integration"
+                    "label": "cURL",
+                    "mark": "C"
                 },
                 {
-                    "label": "API Validation"
+                    "label": "JSON",
+                    "mark": "{}"
+                },
+                {
+                    "label": "Swagger",
+                    "mark": "{}"
+                },
+                {
+                    "label": "ESB Integration",
+                    "mark": "ESB"
+                },
+                {
+                    "label": "API Validation",
+                    "mark": "✓"
+                },
+                {
+                    "label": "HMAC / JWT Auth",
+                    "mark": "✓"
+                },
+                {
+                    "label": "Contract Testing",
+                    "mark": "✓"
                 }
             ]
         },
         {
-            "title": "Performance Testing",
-            "description": "Assess system performance, stability, and scalability under different load conditions.",
+            "title": "Performance & Stress Testing",
+            "description": "Assess system performance, stability, and application behavior under different load conditions.",
             "icon": "gauge",
             "tags": [
                 {
                     "label": "Apache JMeter",
-                    "logo": "apachejmeter"
+                    "logo": "apachejmeter",
+                    "mark": "JM"
                 },
                 {
-                    "label": "Load Testing"
+                    "label": "Grafana K6",
+                    "logo": "grfanak6",
+                    "mark": "k6"
                 },
                 {
-                    "label": "Stress Testing"
+                    "label": "Kibana",
+                    "logo": "Kibana",
+                    "mark": "Kb"
                 },
                 {
-                    "label": "Response Time Analysis"
+                    "label": "Elastic APM",
+                    "logo": "elastic",
+                    "mark": "E"
+                },
+                {
+                    "label": "Load Testing",
+                    "mark": "LT"
+                },
+                {
+                    "label": "Stress Testing",
+                    "mark": "ST"
+                },
+                {
+                    "label": "Response Time Analysis",
+                    "mark": "RT"
                 }
             ]
         },
@@ -95,24 +154,39 @@
             "tags": [
                 {
                     "label": "PostgreSQL",
-                    "logo": "postgresql"
+                    "logo": "postgresql",
+                    "mark": "PG"
                 },
                 {
                     "label": "SQL Server",
-                    "logo": "microsoftsqlserver"
+                    "logo": "microsoftsqlserver",
+                    "mark": "SQL"
                 },
                 {
                     "label": "Oracle",
-                    "logo": "oracle"
+                    "logo": "oracle",
+                    "mark": "O"
                 },
                 {
-                    "label": "SQL"
+                    "label": "MongoDB",
+                    "logo": "mongodb",
+                    "mark": "M"
                 },
                 {
-                    "label": "Test Data Preparation"
+                    "label": "SQL",
+                    "mark": "SQL"
                 },
                 {
-                    "label": "Data Validation"
+                    "label": "Redis",
+                    "mark": "R"
+                },
+                {
+                    "label": "Toad/DBeaver",
+                    "mark": "TD"
+                },
+                {
+                    "label": "ETL/Data Mapping Validation",
+                    "mark": "✓"
                 }
             ]
         },
@@ -123,30 +197,37 @@
             "tags": [
                 {
                     "label": "PHP",
-                    "logo": "php"
+                    "logo": "php",
+                    "mark": "PHP"
                 },
                 {
                     "label": ".NET",
-                    "logo": "dotnet"
+                    "logo": "dotnet",
+                    "mark": ".N"
                 },
                 {
                     "label": "JavaScript",
-                    "logo": "javascript"
+                    "logo": "javascript",
+                    "mark": "JS"
                 },
                 {
                     "label": "HTML",
-                    "logo": "html5"
+                    "logo": "html5",
+                    "mark": "5"
                 },
                 {
                     "label": "CSS",
-                    "logo": "css3"
+                    "logo": "css",
+                    "mark": "3"
                 },
                 {
                     "label": "Git",
-                    "logo": "git"
+                    "logo": "git",
+                    "mark": "G"
                 },
                 {
-                    "label": "CI/CD"
+                    "label": "CI/CD",
+                    "mark": "CI"
                 }
             ]
         }
@@ -155,14 +236,7 @@
         {
             "name": "Temenos T24",
             "detail": "R10 & R24",
-            "logo": null,
             "mark": "T24"
-        },
-        {
-            "name": "Core Banking",
-            "detail": "Systems",
-            "logo": null,
-            "mark": "CB"
         },
         {
             "name": "SAP",
@@ -170,10 +244,15 @@
             "logo": "sap",
             "mark": "SAP"
         },
+         {
+            "name": "Oracle",
+            "detail": "E-Business Suite (EBS)",
+            "logo": "oracle",
+            "mark": "O"
+        },
         {
             "name": "Enterprise Service Bus",
-            "detail": "(ESB)",
-            "logo": null,
+            "detail": "Custom Middleware Integration",
             "mark": "ESB"
         }
     ],
@@ -181,14 +260,16 @@
         "katalon": "22B573",
         "postman": "FF6C37",
         "apachejmeter": "D22128",
+        "elastic": "00BFB3",
         "postgresql": "4169E1",
         "microsoftsqlserver": "CC2927",
         "oracle": "F80000",
+        "mongodb": "47A248",
         "php": "777BB4",
         "dotnet": "512BD4",
         "javascript": "F7DF1E",
         "html5": "E34F26",
-        "css3": "1572B6",
+        "css": "1572B6",
         "git": "F05032",
         "sap": "0FA6E8"
     }

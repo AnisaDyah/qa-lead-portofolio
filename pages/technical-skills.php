@@ -1,35 +1,21 @@
 <?php
 /*
  * Page 6 — Technical Skills
- * Content is maintained separately in /data/technical-skills.json.
- * Include this file through index.php?page=technical-skills.
+ * Content: /data/technical-skills.json
+ * Styling follows the QA Management page design language.
  */
-
-$dataFile = dirname(__DIR__) . '/data/technical-skills.json';
-$technicalData = [];
-
-if (is_file($dataFile)) {
-    $jsonContent = file_get_contents($dataFile);
-    $decodedData = json_decode($jsonContent, true);
-
-    if (json_last_error() === JSON_ERROR_NONE && is_array($decodedData)) {
-        $technicalData = $decodedData;
-    }
-}
-
+$technicalData = load_json('technical-skills.json');
 $technicalGroups = $technicalData['technical_groups'] ?? [];
 $platforms = $technicalData['platforms'] ?? [];
 $logoColors = $technicalData['logo_colors'] ?? [];
 
 function technical_logo_url(string $slug, array $logoColors): string
 {
-    $color = $logoColors[$slug] ?? '24231F';
+    $color = $logoColors[$slug] ?? '3659D9';
     return 'https://cdn.simpleicons.org/' . rawurlencode($slug) . '/' . rawurlencode($color);
 }
 ?>
-
 <link rel="stylesheet" href="assets/css/technical-skills.css">
-
 <section class="tech-hero" aria-labelledby="technical-skills-title">
     <!-- <div class="tech-hero-index">
         <span class="tech-eyebrow">PORTFOLIO / WORKSPACE</span>
@@ -37,86 +23,76 @@ function technical_logo_url(string $slug, array $logoColors): string
     </div> -->
     <div class="tech-hero-title">
         <p class="eyebrow">WORKSPACE / TECHNICAL</p>
-        <h1 id="technical-skills-title">Technical<br><span>Skills.</span></h1>
+        <h1 id="technical-skills-title">Technical <span>Skills.</span></h1>
     </div>
     <p class="tech-hero-description">
         Practical technical capabilities, tools, and technologies I use to support
-        software quality, reliability, and integration across business systems.
+        software quality, reliability, and integration across enterprise financial, ERP, and middleware ecosystems.
     </p>
 </section>
 
-<section class="tech-skill-list" aria-label="Technical skill categories">
-    <?php foreach ($technicalGroups as $index => $group): ?>
-        <article class="tech-skill-row">
-            <div class="tech-row-number"><?= sprintf('%02d', $index + 1) ?></div>
-
-            <div class="tech-row-icon tech-icon-<?= e($group['icon'] ?? '') ?>" aria-hidden="true">
-                <?php if (($group['icon'] ?? '') === 'clipboard'): ?>
-                    <svg viewBox="0 0 48 48"><rect x="10" y="8" width="28" height="34" rx="3"/><path d="M18 8V5h12v3M17 20l3 3 6-7M17 31l3 3 6-7M29 21h4M29 32h4"/></svg>
-                <?php elseif (in_array(($group['icon'] ?? ''), ['code', 'brackets'], true)): ?>
-                    <svg viewBox="0 0 48 48"><path d="M17 12 5 24l12 12M31 12l12 12-12 12M27 7l-6 34"/></svg>
-                <?php elseif (($group['icon'] ?? '') === 'api'): ?>
-                    <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="m17 29 14-14M18 17l4-4M27 34l4-4M14 34l-3 3M34 14l3-3"/></svg>
-                <?php elseif (($group['icon'] ?? '') === 'gauge'): ?>
-                    <svg viewBox="0 0 48 48"><path d="M8 32a17 17 0 1 1 32 0M14 32h20M24 24l9-9"/><circle cx="24" cy="24" r="2"/></svg>
-                <?php else: ?>
-                    <svg viewBox="0 0 48 48"><ellipse cx="24" cy="10" rx="15" ry="6"/><path d="M9 10v27c0 3 7 6 15 6s15-3 15-6V10M9 23c0 3 7 6 15 6s15-3 15-6"/></svg>
-                <?php endif; ?>
-            </div>
-
-            <div class="tech-row-copy">
-                <h2><?= e($group['title'] ?? '') ?></h2>
-                <p><?= e($group['description'] ?? '') ?></p>
-            </div>
-
-            <div class="tech-row-tags">
-                <?php foreach (($group['tags'] ?? []) as $tag): ?>
-                    <span class="tech-tag">
-                        <?php if (!empty($tag['logo'])): ?>
-                            <img
-                                src="<?= e(technical_logo_url($tag['logo'], $logoColors)) ?>"
-                                alt=""
-                                loading="lazy"
-                                onerror="this.hidden=true"
-                            >
+    <section class="tech-skill-list" aria-label="Technical skill categories">
+        <?php foreach ($technicalGroups as $index => $group): ?>
+            <article class="tech-skill-row">
+                <div class="tech-row-heading">
+                    <span class="tech-row-number"><?= sprintf('%02d', $index + 1) ?></span>
+                    <span class="tech-row-icon" aria-hidden="true">
+                        <?php if (($group['icon'] ?? '') === 'clipboard'): ?>
+                            <svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="18" rx="2"/><path d="M9 4V2h6v2M8 10l1.5 1.5L12 9M14 11h2M8 16l1.5 1.5L12 15M14 17h2"/></svg>
+                        <?php elseif (in_array(($group['icon'] ?? ''), ['code','brackets'], true)): ?>
+                            <svg viewBox="0 0 24 24"><path d="m8 6-6 6 6 6M16 6l6 6-6 6M14 3l-4 18"/></svg>
+                        <?php elseif (($group['icon'] ?? '') === 'api'): ?>
+                            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 15 8-8M8 8l2-2M14 18l2-2"/></svg>
+                        <?php elseif (($group['icon'] ?? '') === 'gauge'): ?>
+                            <svg viewBox="0 0 24 24"><path d="M3 17a9 9 0 1 1 18 0M6 17h12M12 12l5-5"/><circle cx="12" cy="12" r="1"/></svg>
+                        <?php elseif (($group['icon'] ?? '') === 'gear'): ?>
+                            <svg viewBox="0 0 24 24"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg>
+                        <?php else: ?>
+                            <svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
                         <?php endif; ?>
-                        <span><?= e($tag['label'] ?? '') ?></span>
                     </span>
-                <?php endforeach; ?>
-            </div>
-        </article>
-    <?php endforeach; ?>
-</section>
-
-<section class="tech-platforms" aria-labelledby="tech-platforms-title">
-    <div class="tech-platform-heading">
-        <p class="eyebrow">SYSTEMS &amp; ENVIRONMENTS</p>
-        <h2 id="tech-platforms-title">Platform<br>Experience</h2>
-    </div>
-    <div class="tech-platform-grid">
-        <?php foreach ($platforms as $platform): ?>
-            <article class="tech-platform-item">
-                <?php if (!empty($platform['logo'])): ?>
-                    <img
-                        class="tech-platform-logo"
-                        src="<?= e(technical_logo_url($platform['logo'], $logoColors)) ?>"
-                        alt="<?= e($platform['name'] ?? '') ?> logo"
-                        loading="lazy"
-                        onerror="this.hidden=true"
-                    >
-                <?php else: ?>
-                    <span class="tech-platform-mark" aria-hidden="true"><?= e($platform['mark'] ?? '') ?></span>
-                <?php endif; ?>
-                <div>
-                    <h3><?= e($platform['name'] ?? '') ?></h3>
-                    <p><?= e($platform['detail'] ?? '') ?></p>
+                </div>
+                <div class="tech-row-copy">
+                    <h2><?= e($group['title'] ?? '') ?></h2>
+                    <p><?= e($group['description'] ?? '') ?></p>
+                </div>
+                <div class="tech-row-tools">
+                    <?php foreach (($group['tags'] ?? []) as $tag): ?>
+                        <span class="tech-tool-chip">
+                            <span class="tech-tool-icon" aria-hidden="true">
+                                <?php if (!empty($tag['logo'])): ?>
+                                    <img src="<?= e(technical_logo_url($tag['logo'], $logoColors)) ?>" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                                <?php endif; ?>
+                                <span class="tech-tool-fallback" <?= !empty($tag['logo']) ? 'hidden' : '' ?>><?= e($tag['mark'] ?? '•') ?></span>
+                            </span>
+                            <span><?= e($tag['label'] ?? '') ?></span>
+                        </span>
+                    <?php endforeach; ?>
                 </div>
             </article>
         <?php endforeach; ?>
-    </div>
-</section>
+    </section>
 
-<p class="tech-disclaimer">
-    Tools and platforms are listed to reflect practical exposure and working experience.
-    Specific depth of use may vary by project and responsibility.
-</p>
+    <section class="tech-platforms" aria-labelledby="tech-platforms-title">
+        <div class="tech-section-heading">
+            <div>
+                <div class="eyebrow">SYSTEMS &amp; ENVIRONMENTS</div>
+                <h2 id="tech-platforms-title">Platform Experience</h2>
+            </div>
+            <p>Enterprise platforms and business systems encountered across project delivery.</p>
+        </div>
+        <div class="tech-platform-grid">
+            <?php foreach ($platforms as $platform): ?>
+                <article class="tech-platform-card">
+                    <span class="tech-platform-icon" aria-hidden="true">
+                        <?php if (!empty($platform['logo'])): ?>
+                            <img src="<?= e(technical_logo_url($platform['logo'], $logoColors)) ?>" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <?php endif; ?>
+                        <span <?= !empty($platform['logo']) ? 'hidden' : '' ?>><?= e($platform['mark'] ?? '•') ?></span>
+                    </span>
+                    <div><h3><?= e($platform['name'] ?? '') ?></h3><p><?= e($platform['detail'] ?? '') ?></p></div>
+                </article>
+            <?php endforeach; ?>
+        </div>
+    </section>
+
