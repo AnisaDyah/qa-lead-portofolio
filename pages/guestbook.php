@@ -8,10 +8,15 @@ $reviews = is_array($reviews) ? $reviews : [];
 $activeReviews = array_values(array_filter($reviews, static fn(array $r): bool => ($r['is_active'] ?? false) === true));
 usort($activeReviews, static fn(array $a,array $b): int => strcmp((string)($b['created_at']??''),(string)($a['created_at']??'')));
 $reviewCount = count($activeReviews);
+$ratingTotal = 0;
+foreach ($activeReviews as $activeReview) $ratingTotal += max(0, min(5, (int)($activeReview['rating'] ?? 0)));
+$averageRating = $reviewCount > 0 ? $ratingTotal / $reviewCount : 0;
+$summaryStars = (int)round($averageRating);
 ?>
 <!-- <link rel="stylesheet" href="assets/css/guestbook.css"> -->
 <section class="guestbook-page">
  <!-- <header class="guestbook-intro"><p class="guestbook-eyebrow">GUESTBOOK</p><h2>A few words from you.</h2><p class="guestbook-lead">Have we worked together? I’d love to hear about your experience working with me, whether on a project, in a team, or in any collaboration.</p></header> -->
+ <div class="review-intro-row">
  <section class="page-intro guestbook-intro">
     <p class="eyebrow">Review</p>
     <h1>Testimonials<br><span>and Recomendation</span></h1>
@@ -20,6 +25,12 @@ $reviewCount = count($activeReviews);
         whether on a project, in a team, or through any collaboration.
     </p>
 </section>
+ <aside class="review-rating-summary" aria-label="Average rating: <?= number_format($averageRating, 1) ?> out of 5 from <?= $reviewCount ?> <?= $reviewCount === 1 ? 'review' : 'reviews' ?>">
+    <strong><?= number_format($averageRating, 1) ?></strong>
+    <span class="review-summary-stars" aria-hidden="true"><?= str_repeat('★', $summaryStars) ?><span><?= str_repeat('☆', 5 - $summaryStars) ?></span></span>
+    <small><?= $reviewCount ?> <?= $reviewCount === 1 ? 'review' : 'reviews' ?></small>
+ </aside>
+ </div>
  <div class="guestbook-columns editorial-rule">
   <!-- <section class="review-form-section" aria-labelledby="review-form-title"><h3 id="review-form-title">Leave a review</h3><p class="review-section-intro">Share your experience or feedback about working with me.</p> -->
   <section class="guestbook-form-panel" aria-labelledby="review-form-title">

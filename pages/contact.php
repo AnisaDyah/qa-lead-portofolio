@@ -11,12 +11,16 @@
     <p>Open to meaningful conversations about quality and technology.</p>
     <div class="contact-links">
       <a href="mailto:anisaalmahfudi@gmail.com">
-        <span class="contact-link-label">EMAIL</span>
-        <span>anisaalmahfudi@gmail.com ↗</span>
+        <span class="contact-brand-icon contact-brand-icon-email" aria-hidden="true"><i data-lucide="mail"></i></span>
+        <span class="contact-link-content"><span class="contact-link-label">EMAIL</span><span>anisaalmahfudi@gmail.com ↗</span></span>
       </a>
       <a href="https://www.linkedin.com/in/anisa-almahfudi/" target="_blank" rel="noopener noreferrer">
-        <span class="contact-link-label">LINKEDIN</span>
-        <span>Connect on LinkedIn ↗</span>
+        <span class="contact-brand-icon contact-brand-icon-linkedin" aria-hidden="true"><b>in</b></span>
+        <span class="contact-link-content"><span class="contact-link-label">LINKEDIN</span><span>Connect on LinkedIn ↗</span></span>
+      </a>
+      <a href="https://wa.me/6285174267163" target="_blank" rel="noopener noreferrer">
+        <span class="contact-brand-icon contact-brand-icon-whatsapp" aria-hidden="true"><i data-lucide="message-circle"></i></span>
+        <span class="contact-link-content"><span class="contact-link-label">WHATSAPP</span><span>+6285174267163 ↗</span></span>
       </a>
       <!-- <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
         <span class="contact-link-label">GITHUB</span>
