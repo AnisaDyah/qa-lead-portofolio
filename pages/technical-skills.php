@@ -59,13 +59,13 @@ function technical_logo_url(string $slug, array $logoColors): string
                 <div class="tech-row-tools">
                     <?php foreach (($group['tags'] ?? []) as $tag): ?>
                         <span class="tech-tool-chip">
-                            <span class="tech-tool-icon" aria-hidden="true">
-                                <?php if (!empty($tag['logo'])): ?>
-                                    <img src="<?= e(technical_logo_url($tag['logo'], $logoColors)) ?>" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                            <span class="tech-tool-icon" data-logo="<?= e($tag['logo'] ?? '') ?>" aria-hidden="true">
+                                <?php if (!empty($tag['logo']) || !empty($tag['logo_url'])): ?>
+                                    <img src="<?= e($tag['logo_url'] ?? technical_logo_url($tag['logo'], $logoColors)) ?>" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
                                 <?php endif; ?>
-                                <span class="tech-tool-fallback" <?= !empty($tag['logo']) ? 'hidden' : '' ?>><?= e($tag['mark'] ?? '•') ?></span>
+                                <span class="tech-tool-fallback" <?= (!empty($tag['logo']) || !empty($tag['logo_url'])) ? 'hidden' : '' ?>><?php if (!empty($tag['icon'])): ?><i data-lucide="<?= e($tag['icon']) ?>"></i><?php else: ?><?= e($tag['mark'] ?? '•') ?><?php endif; ?></span>
                             </span>
-                            <span><?= e($tag['label'] ?? '') ?></span>
+                            <?php if (trim((string)($tag['label'] ?? '')) !== ''): ?><span><?= e($tag['label']) ?></span><?php else: ?><span class="visually-hidden">Oracle Database</span><?php endif; ?>
                         </span>
                     <?php endforeach; ?>
                 </div>
@@ -83,14 +83,14 @@ function technical_logo_url(string $slug, array $logoColors): string
         </div>
         <div class="tech-platform-grid">
             <?php foreach ($platforms as $platform): ?>
-                <article class="tech-platform-card">
-                    <span class="tech-platform-icon" aria-hidden="true">
-                        <?php if (!empty($platform['logo'])): ?>
-                            <img src="<?= e(technical_logo_url($platform['logo'], $logoColors)) ?>" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                <article class="tech-platform-card<?= ($platform['layout'] ?? '') === 'stacked' ? ' tech-platform-card-stacked' : '' ?>">
+                    <span class="tech-platform-icon" data-logo="<?= e($platform['logo'] ?? '') ?>" aria-hidden="true">
+                        <?php if (!empty($platform['logo']) || !empty($platform['logo_url'])): ?>
+                            <img src="<?= e($platform['logo_url'] ?? technical_logo_url($platform['logo'], $logoColors)) ?>" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
                         <?php endif; ?>
-                        <span <?= !empty($platform['logo']) ? 'hidden' : '' ?>><?= e($platform['mark'] ?? '•') ?></span>
+                        <span <?= (!empty($platform['logo']) || !empty($platform['logo_url'])) ? 'hidden' : '' ?>><?php if (!empty($platform['icon'])): ?><i data-lucide="<?= e($platform['icon']) ?>"></i><?php else: ?><?= e($platform['mark'] ?? '•') ?><?php endif; ?></span>
                     </span>
-                    <div><h3><?= e($platform['name'] ?? '') ?></h3><p><?= e($platform['detail'] ?? '') ?></p></div>
+                    <div><?php if (trim((string)($platform['name'] ?? '')) !== ''): ?><h3><?= e($platform['name']) ?></h3><?php endif; ?><?php if (trim((string)($platform['detail'] ?? '')) !== ''): ?><p><?= e($platform['detail']) ?></p><?php endif; ?></div>
                 </article>
             <?php endforeach; ?>
         </div>

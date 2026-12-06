@@ -39,7 +39,8 @@
             "tags": [
                 {
                     "label": "Katalon Studio",
-                    "logo": "katalon",
+                    "logo_url": "assets/images/tools/katalon.svg",
+                    "icon": "test-tube",
                     "mark": "K"
                 },
                 {
@@ -49,7 +50,7 @@
                 },
                 {
                     "label": "Groovy",
-                    "logo": "Groovy",
+                    "logo": "apachegroovy",
                     "mark": "G"
                 },
                 {
@@ -76,34 +77,42 @@
                 },
                 {
                     "label": "REST API",
+                    "icon": "network",
                     "mark": "API"
                 },
                 {
                     "label": "cURL",
+                    "icon": "terminal",
                     "mark": "C"
                 },
                 {
                     "label": "JSON",
+                    "icon": "braces",
                     "mark": "{}"
                 },
                 {
                     "label": "Swagger",
+                    "icon": "file-code-2",
                     "mark": "{}"
                 },
                 {
                     "label": "ESB Integration",
+                    "icon": "workflow",
                     "mark": "ESB"
                 },
                 {
                     "label": "API Validation",
+                    "icon": "shield-check",
                     "mark": "✓"
                 },
                 {
                     "label": "HMAC / JWT Auth",
+                    "icon": "key-round",
                     "mark": "✓"
                 },
                 {
                     "label": "Contract Testing",
+                    "icon": "file-check-2",
                     "mark": "✓"
                 }
             ]
@@ -120,12 +129,12 @@
                 },
                 {
                     "label": "Grafana K6",
-                    "logo": "grfanak6",
+                    "logo": "k6",
                     "mark": "k6"
                 },
                 {
                     "label": "Kibana",
-                    "logo": "Kibana",
+                    "logo": "kibana",
                     "mark": "Kb"
                 },
                 {
@@ -160,11 +169,15 @@
                 {
                     "label": "SQL Server",
                     "logo": "microsoftsqlserver",
+                    "logo_url": "assets/images/tools/microsoftsqlserver.svg",
+                    "icon": "database",
                     "mark": "SQL"
                 },
                 {
-                    "label": "Oracle",
+                    "label": "",
                     "logo": "oracle",
+                    "logo_url": "assets/images/tools/oracle.svg",
+                    "icon": "database",
                     "mark": "O"
                 },
                 {
@@ -173,19 +186,23 @@
                     "mark": "M"
                 },
                 {
-                    "label": "SQL",
-                    "mark": "SQL"
+                    "label": "SQL/NoSQL",
+                    "icon": "database",
+                    "mark": "SQL/NoSQL"
                 },
                 {
                     "label": "Redis",
+                    "logo": "redis",
                     "mark": "R"
                 },
                 {
                     "label": "Toad/DBeaver",
+                    "logo": "dbeaver",
                     "mark": "TD"
                 },
                 {
                     "label": "ETL/Data Mapping Validation",
+                    "icon": "workflow",
                     "mark": "✓"
                 }
             ]
@@ -227,6 +244,7 @@
                 },
                 {
                     "label": "CI/CD",
+                    "icon": "git-branch",
                     "mark": "CI"
                 }
             ]
@@ -236,6 +254,7 @@
         {
             "name": "Temenos T24",
             "detail": "R10 & R24",
+            "icon": "landmark",
             "mark": "T24"
         },
         {
@@ -245,19 +264,28 @@
             "mark": "SAP"
         },
          {
-            "name": "Oracle",
-            "detail": "E-Business Suite (EBS)",
+            "name": "",
+            "detail": "E-Business Suite",
             "logo": "oracle",
-            "mark": "O"
+            "logo_url": "assets/images/tools/oracle.svg",
+            "icon": "database",
+            "mark": "O",
+            "layout": "stacked"
         },
         {
             "name": "Enterprise Service Bus",
             "detail": "Custom Middleware Integration",
+            "icon": "workflow",
             "mark": "ESB"
         }
     ],
     "logo_colors": {
         "katalon": "22B573",
+        "apachegroovy": "4298B8",
+        "dbeaver": "382923",
+        "oracle": "F80000",
+        "kibana": "005571",
+        "k6": "7D64FF",
         "postman": "FF6C37",
         "apachejmeter": "D22128",
         "elastic": "00BFB3",
