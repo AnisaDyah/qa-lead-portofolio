@@ -24,13 +24,14 @@ $aboutStats = [
     ],
 ];
 ?>
+<link rel="stylesheet" href="assets/css/management.css">
+<link rel="stylesheet" href="assets/css/about-page.css">
 <section class="page-intro about-intro">
   <div><p class="eyebrow">ABOUT</p><h1>QA Engineer <span>Anisa Almahfudi.</span></h1>
-  <strong style="margin-top:40px; color:#77756f">Quality Engineering · System Integration · QA Leadership</strong>
+  <strong class="about-tagline">Quality Engineering · System Integration · QA Leadership</strong>
 </div>
-  <p class="intro-statement">Connecting the dots between business needs and software quality - Building software quality through technical expertise, system understanding, and effective team leadership.</span></p>
+  <p class="intro-statement">Connecting the dots between business needs and software quality - Building software quality through technical expertise, system understanding, and effective team leadership.</p>
 </section>
-<link rel="stylesheet" href="assets/css/style.css">
 <section class="about-highlights"
              aria-label="Professional highlights">
 
@@ -89,7 +90,7 @@ $aboutStats = [
 </section>
 
 
-<section class="career-perspective">
+<section class="career-perspective about-career">
 
     <div class="career-header">
         <span class="career-eyebrow">
@@ -99,6 +100,11 @@ $aboutStats = [
         <span class="career-index">
             MY JOURNEY
         </span>
+    </div>
+
+    <div class="about-section-intro">
+        <h2>From building software to leading quality.</h2>
+        <p>A career shaped by understanding how applications are built, how business needs become systems, and how quality is sustained through delivery.</p>
     </div>
 
     <!-- <h2 class="career-title">
@@ -152,7 +158,7 @@ $aboutStats = [
 </section>
 
 <!-- PROFESSIONAL FOCUS -->
-<section class="professional-focus">
+<section class="professional-focus about-focus-section">
 
     <div class="focus-header">
         <span class="focus-eyebrow">
@@ -162,6 +168,11 @@ $aboutStats = [
         <span class="focus-index">
             EXPERTISE
         </span>
+    </div>
+
+    <div class="about-section-intro focus-section-intro">
+        <h2>Quality across the delivery lifecycle.</h2>
+        <p>Combining testing expertise, system knowledge, and team leadership to help deliver reliable software.</p>
     </div>
 
     <!-- <h2 class="focus-title">
@@ -177,13 +188,13 @@ $aboutStats = [
     <div class="focus-grid">
 
         <!-- 01 Quality Engineering -->
-        <article class="focus-card">
+        <article class="management-competency panel">
             <!-- <span class="focus-number">01</span> -->
 
-            <div class="focus-icon">
+            <span class="management-competency-icon" aria-hidden="true">
                 <i data-lucide="shield-check"></i>
-                <h2 style="margin-top:20px; margin-left:10px">Software Testing & Quality Engineering</h2>
-            </div>
+            </span>
+            <h3>Software Testing &amp; Quality Engineering</h3>
 
 
             <p>
@@ -200,13 +211,13 @@ $aboutStats = [
 
 
         <!-- 02 System Integration -->
-        <article class="focus-card">
+        <article class="management-competency panel">
             <!-- <span class="focus-number">02</span> -->
 
-            <div class="focus-icon">
+            <span class="management-competency-icon" aria-hidden="true">
                 <i data-lucide="workflow"></i>
-                <h2 style="margin-top:20px; margin-left:10px">  System Integration</h2>
-            </div>
+            </span>
+            <h3>System Integration</h3>
 
             <p>
                 Validating communication, data exchange,
@@ -223,13 +234,13 @@ $aboutStats = [
 
 
         <!-- 03 QA Governance -->
-        <article class="focus-card">
+        <article class="management-competency panel">
             <!-- <span class="focus-number">03</span> -->
 
-            <div class="focus-icon">
+            <span class="management-competency-icon" aria-hidden="true">
                 <i data-lucide="clipboard-check"></i>
-                <h2 style="margin-top:20px; margin-left:10px">Business Process & Domain Knowledge</h2>
-            </div>
+            </span>
+            <h3>Business Process &amp; Domain Knowledge</h3>
 
             <p>
                 Understanding diverse enterprise business processes, including banking, financial services, procurement, and enterprise systems.
@@ -244,13 +255,13 @@ $aboutStats = [
 
 
         <!-- 04 Delivery & Leadership -->
-        <article class="focus-card">
+        <article class="management-competency panel">
             <!-- <span class="focus-number">04</span> -->
 
-            <div class="focus-icon">
+            <span class="management-competency-icon" aria-hidden="true">
                 <i data-lucide="users"></i>
-                <h2 style="margin-top:20px; margin-left:10px">Leadership & Collaboration</h2>
-            </div>
+            </span>
+            <h3>Leadership &amp; Collaboration</h3>
 
             <p>
                Leading QA teams, establishing quality processes, managing testing activities, and collaborating with technical and business stakeholders.
@@ -271,6 +282,6 @@ $aboutStats = [
   <p class="eyebrow">PROFESSIONAL BELIEF / 01</p>
   <div><h2>Good quality comes from <em>clear thinking</em>, disciplined execution, and shared ownership.</h2><p>I value practical processes that help teams work with clarity: requirements that can be tested, responsibilities that are understood, evidence that can be reviewed, and risks that are communicated early.</p></div>
 </section> -->
-<section class="education-strip editorial-rule">
+<section class="education-strip panel about-education">
   <p class="eyebrow">EDUCATION<br><strong>2016-2020</strong></p><div><h2>Bachelor of Applied Computer</h2><p style="margin-left:-60px">State Polytechnic of Malang | Study Program: Informatics Engineering</p></div><strong>GPA 3.73 / 4.00</strong>
 </section>
