@@ -6,13 +6,50 @@
     "roleCategory": "Developer",
     "company": "Freelence",
     "period": "Ags 2019 - Des 2019",
-    "category": "Agriculture / Expert System",
+    "category": "Decision Support & Expert Systems",
     "summary": "A PHP expert system that applies Dempster-Shafer theory to assess potential profit and loss in chicken farming using current egg-price information.",
     "scope": [
       "Represent expert knowledge and business-risk evidence",
       "Use current egg-price information as an input",
       "Apply Dempster-Shafer evidence combination to assess potential profit and loss"
     ],
+    "developmentDelivery": {
+      "tasksDelivered": {
+        "title": "Tasks Delivered",
+        "description": "Completed application development tasks covering database setup, user and vendor management, date validation, forecasting calculations, probability matrices, data visualization, and Excel reporting.",
+        "items": [
+          "Set up the application structure and database",
+          "Translated the Dempster-Shafer combination formula into application logic",
+          "Implemented forecasting calculations and two-month projection logic",
+          "Developed input and forecasting-date validation",
+          "Built user and vendor management modules",
+          "Implemented data visualization and Excel reporting"
+        ]
+      },
+      "gitCommits": {
+        "title": "Git Commits",
+        "value": 32,
+        "unit": "commits",
+        "description": "Commits authored under the project owner's GitHub account, contributing to 34 recorded commits in the repository.",
+        "repository": "expert_systme",
+        "totalRepositoryCommits": 34,
+        "totalContributors": 2
+      },
+      "featuresBuilt": {
+        "title": "Features Built",
+        "description": "Developed a PHP CodeIgniter expert system using PostgreSQL, implementing Dempster-Shafer Theory to assess potential profit and loss in chicken farming using egg-price information.",
+        "items": [
+          "Implementation of the Dempster-Shafer combination formula into the application algorithm",
+          "Business risk analysis using Dempster-Shafer Theory",
+          "Forecasting calculations and two-month projections",
+          "Fuzzification and probability-matrix processing",
+          "Admin and user deposit visualization",
+          "Deposit recap and Excel reporting",
+          "User and vendor management",
+          "Input and date validation"
+        ]
+      }
+    },
     "workflow": "",
     "metricsQa": [
       "Total test cases: Not applicable / not documented",
@@ -21,15 +58,41 @@
       "Bug/fail management: Not documented"
     ],
     "tools": [
-      "PHP"
-    ],
-    "deliverables": [],
-    "visualization": "",
-    "skills": [
       "PHP",
-      "Dempster-Shafer method",
-      "expert systems"
-    ]
+      "JavaScript",
+      "CodeIgniter",
+      "PostgreSQL",
+      "Git",
+      "GitHub"
+    ],
+    "deliverables": [
+      "Web-Based Business Risk Analysis Application",
+      "Dempster-Shafer Algorithm Implementation"
+    ],
+    "visualization": "",
+    "documentationImages": [
+      {
+        "src": "assets/images/projects/page-03-image-01.jpg",
+        "caption": "Business Risk Analysis, Image 01"
+      },
+      {
+        "src": "assets/images/projects/page-03-image-02.png",
+        "caption": "Business Risk Analysis, Image 02"
+      },
+      {
+        "src": "assets/images/projects/page-03-image-03.png",
+        "caption": "Business Risk Analysis, Image 03"
+      }
+    ],
+    "skills": [
+      "Backend Development",
+      "Expert System Development",
+      "Decision-Support Systems",
+      "Algorithm Implementation",
+      "Database Integration"
+    ],
+    "projectType": "Decision support and expert system",
+    "status": 1
   },
   {
     "id": "decision-maker-app-for-east-kalimantan-police",
@@ -57,16 +120,24 @@
     ],
     "deliverables": [],
     "visualization": "",
+    "documentationImages": [
+      {
+        "src": "assets/images/projects/page-02-image-04.jpg",
+        "caption": "MOORA Decision Support System Dashboard"
+      }
+    ],
     "skills": [
       "PHP",
       "MOORA",
       "decision support systems"
-    ]
+    ],
+    "projectType": "Decision support and expert system",
+    "status": 0
   },
   {
     "id": "sistem-pakar-penyakit-kulit-sipaku",
     "no": 3,
-    "title": "Sistem Pakar Penyakit Kulit (SIPAKU)",
+    "title": "Skin Disease Expert System (SIPAKU)",
     "roleCategory": "Developer",
     "company": "Freelence",
     "period": "Mar 2020 - Jul 2020",
@@ -77,6 +148,38 @@
       "Process user-provided facts against the knowledge base",
       "Apply Forward Chaining to infer and display a diagnostic result"
     ],
+    "developmentDelivery": {
+      "tasksDelivered": {
+        "title": "Tasks Delivered",
+        "description": "Developed the expert knowledge base, diagnostic rules, and Forward Chaining inference logic to process user-provided facts and derive diagnostic conclusions.",
+        "items": [
+          "Represented expert knowledge about skin diseases",
+          "Developed knowledge-based diagnostic rules",
+          "Implemented Forward Chaining inference logic",
+          "Processed user-provided facts against the knowledge base",
+          "Generated diagnostic conclusions from matched rules"
+        ]
+      },
+      "gitCommits": {
+        "title": "Git Commits",
+        "value": 12,
+        "unit": "commits",
+        "description": "Commits authored under the project owner's GitHub account, contributing to 12 recorded commits in the repository.",
+        "repository": "expert_systme",
+        "totalRepositoryCommits": 30,
+        "totalContributors": 2
+      },
+      "featuresBuilt": {
+        "title": "Features Built",
+        "description": "Developed a PHP-based skin disease expert system that applies Forward Chaining to infer diagnostic results from user-provided facts and expert knowledge.",
+        "items": [
+          "Skin disease expert knowledge base",
+          "User-provided diagnostic fact processing",
+          "Forward Chaining rule-based inference",
+          "Automated diagnostic result generation"
+        ]
+      }
+    },
     "workflow": "",
     "metricsQa": [
       "Total test cases: Not applicable / not documented",
@@ -85,48 +188,241 @@
       "Bug/fail management: Not documented"
     ],
     "tools": [
-      "PHP"
-    ],
-    "deliverables": [],
-    "visualization": "",
-    "skills": [
       "PHP",
+      "Git",
+      "Laravel",
+      "PostgreSQL"
+    ],
+    "deliverables": [
+      "Web-Based Skin Disease Expert System",
+      "Forward Chaining Diagnostic Engine"
+    ],
+    "visualization": "",
+    "documentationImages": [
+      {
+        "src": "assets/images/projects/page-02-image-01.jpg",
+        "caption": "SIPAKU Expert System — Image 01"
+      },
+      {
+        "src": "assets/images/projects/page-02-image-02.jpg",
+        "caption": "SIPAKU Expert System — Image 02"
+      },
+      {
+        "src": "assets/images/projects/page-02-image-03.jpg",
+        "caption": "SIPAKU Expert System — Image 03"
+      }
+    ],
+    "skills": [
+      "Expert System Development",
       "Forward Chaining",
-      "expert systems"
-    ]
+      "Rule-Based Reasoning",
+      "Algorithm Implementation"
+    ],
+    "projectType": "Decision support and expert system",
+    "status": 1
   },
   {
     "id": "e-procurement-apllication-for-pt-waskita-beton-preacast-tbk",
     "no": 4,
-    "title": "E-Procurement Apllication For PT. Waskita Beton Preacast, Tbk",
+    "title": "E-Procurement Application for PT. Waskita Beton Precast, Tbk.",
     "roleCategory": "Developer",
     "company": "PT. ITPI Technology",
     "period": "Ags 2020 - Apr 2021",
     "category": "Construction / E-Procurement",
-    "summary": "Full-stack development of an e-procurement application for PT Waskita Beton Precast, Tbk., using PHP and JavaScript.",
+    "summary": "Contributed to the full-stack development of an enterprise e-procurement application for PT Waskita Beton Precast, supporting four main business flows: Dashboard, Vendor Management System (VMS), Tender Management, and E-Catalogue.",
     "scope": [
-      "Develop the application front end using JavaScript",
-      "Develop application back-end functionality using PHP",
-      "Support electronic procurement of supplies, work, and business services"
+      "Develop frontend components using JavaScript",
+      "Develop backend functionality using PHP",
+      "Implement procurement business workflows",
+      "Develop vendor, tender, and catalogue management modules",
+      "Support application integration and validation"
     ],
     "workflow": "",
-    "metricsQa": [
-      "Total test cases: Not applicable / not documented",
-      "Pass rate: Not applicable / not documented",
-      "Test coverage: Not documented",
-      "Bug/fail management: Not documented"
-    ],
+    "metricsQa": [],
     "tools": [
       "PHP",
-      "JavaScript"
-    ],
-    "deliverables": [],
-    "visualization": "",
-    "skills": [
-      "Full-stack development",
-      "PHP",
       "JavaScript",
-      "e-procurement"
+      "HTML", "CSS",
+      "Gitlab",
+      "PostgreSQL",
+      "Rest API",
+      "Postman",
+      "VSCode",
+      "Apache",
+      "Trello"
+    ],
+    "deliverables": [
+      "Enterprise E-Procurement Application",
+      "Dashboard and Monitoring Modules",
+      "Vendor Management System",
+      "Tender Management Modules",
+      "E-Catalogue Modules",
+      {
+        "label": "Live E-Procurement Application",
+        "url": "https://eproc.waskitaprecast.co.id/#/beranda"
+      }
+    ],
+    "visualization": "Four procurement business flows and project delivery metrics.",
+    "documentationImages": [
+      {
+        "src": "assets/images/projects/page-01-image-01.jpg",
+        "caption": "Waskita E-Procurement — Image 01"
+      },
+      {
+        "src": "assets/images/projects/page-01-image-02.jpg",
+        "caption": "Waskita E-Procurement — Image 02"
+      },
+      {
+        "src": "assets/images/projects/page-01-image-03.jpg",
+        "caption": "Waskita E-Procurement — Image 03"
+      },
+      {
+        "src": "assets/images/projects/page-01-image-04.jpg",
+        "caption": "Waskita E-Procurement — Image 04"
+      }
+    ],
+    "skills": [
+      "Full-Stack Development",
+      "Backend Development",
+      "Frontend Development",
+      "Web Application Development",
+      "Business Workflow Implementation",
+      "Module Development",
+      "Procurement System Development"
+    ],
+    "projectType": "E-commerce and procurement",
+    "status": 1,
+    "code": "DEV-EPROC-01",
+    "role": "dev",
+    "roleTitle": "Software Development",
+    "filter": "procurement",
+    "projectTypeDetail": "Enterprise E-Procurement Application",
+    "caseStudy": {
+      "overview": "Contributed to the full-stack development of an enterprise e-procurement application for PT Waskita Beton Precast, supporting four main business flows: Dashboard, Vendor Management System (VMS), Tender Management, and E-Catalogue.",
+      "businessContext": "A web-based procurement platform designed to support procurement operations, supplier interactions, purchasing workflows, and procurement documentation.",
+      "scope": [
+        "Develop frontend components using JavaScript",
+        "Develop backend functionality using PHP",
+        "Implement procurement business workflows",
+        "Develop vendor, tender, and catalogue management modules",
+        "Support application integration and validation"
+      ]
+    },
+    "metrics": {
+      "projectProgress": {
+        "value": 100,
+        "unit": "%"
+      },
+      "tasksCompleted": {
+        "value": 503,
+        "unit": "tasks"
+      },
+      "totalModules": {
+        "value": 114,
+        "unit": "modules",
+        "isEstimate": true,
+        "description": "Counted from visible module entries in the supplied screenshot."
+      }
+    },
+    "developmentDelivery": {
+      "tasksDelivered": {
+        "title": "Tasks Delivered",
+        "value": 503,
+        "unit": "completed tasks",
+        "description": "Completed development tasks across the e-procurement application, covering backend, frontend, and four main procurement business flows.",
+        "items": [
+          "PHP backend development",
+          "JavaScript frontend development",
+          "Dashboard and monitoring functionality",
+          "Vendor Management System modules",
+          "Tender and procurement workflows",
+          "E-Catalogue functionality"
+        ]
+      },
+      "gitCommits": {
+        "title": "Git Commits",
+        "value": 380,
+        "unit": "commits",
+        "description": "Commits authored under the project owner's GitHub account, contributing to 380 recorded commits in the repository.",
+        "repository": "eproc-waskita",
+        "totalRepositoryCommits": 683,
+        "totalContributors": 3
+      },
+      "featuresBuilt": {
+        "title": "Features Built",
+        "value": 4,
+        "unit": "business flows",
+        "description": "Developed application functionality across four main business flows, comprising approximately 114 configured module entries.",
+        "items": [
+          {
+            "name": "Dashboard",
+            "detail": "Procurement monitoring, task tracking, and project progress."
+          },
+          {
+            "name": "Vendor Management System",
+            "detail": "Vendor registration, verification, performance, and administration."
+          },
+          {
+            "name": "Tender Management",
+            "detail": "Tender preparation, evaluation, negotiation, approval, award, and contract workflows."
+          },
+          {
+            "name": "E-Catalogue",
+            "detail": "Product and service catalogue management for procurement activities."
+          }
+        ]
+      }
+    },
+    "sourceNotes": [
+      "Task count and project progress are based on the supplied monitoring dashboard screenshot.",
+      "The total module count is an estimate counted from visible module entries in the supplied screenshot.",
+      "Estimated Git commit activity is not confirmed by repository history.",
+      "PHP backend and JavaScript frontend are based on previously established project information."
+    ],
+    "businessFlows": [
+      {
+        "id": "dashboard",
+        "name": "Dashboard",
+        "description": "Centralized procurement monitoring and operational overview.",
+        "moduleHighlights": [
+          "Project monitoring",
+          "Task monitoring",
+          "Progress tracking"
+        ]
+      },
+      {
+        "id": "vms",
+        "name": "Vendor Management System",
+        "description": "Vendor administration and management processes.",
+        "moduleHighlights": [
+          "Vendor registration",
+          "Vendor verification",
+          "Vendor performance",
+          "Vendor data management"
+        ]
+      },
+      {
+        "id": "tender",
+        "name": "Tender Management",
+        "description": "Tender and procurement lifecycle management.",
+        "moduleHighlights": [
+          "Tender preparation",
+          "Tender evaluation",
+          "Negotiation",
+          "Procurement approval",
+          "Award and contract management"
+        ]
+      },
+      {
+        "id": "e-catalogue",
+        "name": "E-Catalogue",
+        "description": "Product and service catalogue management for procurement activities.",
+        "moduleHighlights": [
+          "Product catalogue",
+          "Catalogue data management",
+          "Procurement catalogue"
+        ]
+      }
     ]
   },
   {
@@ -149,7 +445,9 @@
     "tools": [],
     "deliverables": [],
     "visualization": "",
-    "skills": []
+    "skills": [],
+    "projectType": "Business and operational applications",
+    "status": 1
   },
   {
     "id": "e-procurement-apllication-for-pt-astra-ootparts-tbk",
@@ -177,7 +475,9 @@
     "skills": [
       "System analysis",
       "business workflow analysis"
-    ]
+    ],
+    "projectType": "E-commerce and procurement",
+    "status": 1
   },
   {
     "id": "e-catalogue-apllication-for-pt-astra-ootparts-tbk",
@@ -199,7 +499,9 @@
     "tools": [],
     "deliverables": [],
     "visualization": "",
-    "skills": []
+    "skills": [],
+    "projectType": "E-commerce and procurement",
+    "status": 1
   },
   {
     "id": "e-procurement-application-for-pt-pancaran-maritim-transportindo",
@@ -245,7 +547,9 @@
       "API testing",
       "test planning",
       "defect reporting"
-    ]
+    ],
+    "projectType": "E-commerce and procurement",
+    "status": 1
   },
   {
     "id": "e-procurement-application-for-pt-toyota-motor-manufacturing-indonesia",
@@ -291,7 +595,9 @@
       "JMeter",
       "test planning",
       "defect management"
-    ]
+    ],
+    "projectType": "E-commerce and procurement",
+    "status": 1
   },
   {
     "id": "e-procurement-application-for-pt-astra-otoparts-tbk-change-request",
@@ -334,7 +640,9 @@
       "API testing",
       "Postman",
       "Trello"
-    ]
+    ],
+    "projectType": "E-commerce and procurement",
+    "status": 1
   },
   {
     "id": "e-procurement-application-for-pt-trakindo-utama-change-request",
@@ -377,7 +685,9 @@
       "API testing",
       "Postman",
       "Trello"
-    ]
+    ],
+    "projectType": "E-commerce and procurement",
+    "status": 1
   },
   {
     "id": "themenos-r24-trade-finance",
@@ -417,23 +727,23 @@
     ],
     "visualization": "QA metrics dashboard with scenario status, pass/fail/other breakdown, defect lifecycle, module scope (LC/BG/Trade Finance), and SIT/UAT progress.",
     "documentationImages": [
-    {
-      "src": "assets/images/projects/temenos/dashboard.png",
-      "caption": "QA Dashboard – Test Execution Summary"
-    },
-    {
-      "src": "assets/images/projects/temenos/checklist.png",
-      "caption": "Trade Finance Module – Test Checklist"
-    },
-    {
-      "src": "assets/images/projects/temenos/test-cases.png",
-      "caption": "Test Case Management"
-    },
-    {
-      "src": "assets/images/projects/temenos/pivot.png",
-      "caption": "Test Execution – Pivot Dashboard"
-    }
-  ],
+      {
+        "src": "assets/images/projects/temenos/dashboard.png",
+        "caption": "QA Dashboard – Test Execution Summary"
+      },
+      {
+        "src": "assets/images/projects/temenos/checklist.png",
+        "caption": "Trade Finance Module – Test Checklist"
+      },
+      {
+        "src": "assets/images/projects/temenos/test-cases.png",
+        "caption": "Test Case Management"
+      },
+      {
+        "src": "assets/images/projects/temenos/pivot.png",
+        "caption": "Test Execution – Pivot Dashboard"
+      }
+    ],
     "skills": [
       "QA leadership",
       "test management",
@@ -446,7 +756,9 @@
       "SQL",
       "JIRA",
       "JMeter"
-    ]
+    ],
+    "projectType": "Banking and finance",
+    "status": 1
   },
   {
     "id": "ems",
@@ -484,7 +796,9 @@
       "regression testing",
       "defect management",
       "test reporting"
-    ]
+    ],
+    "projectType": "Banking and finance",
+    "status": 1
   },
   {
     "id": "itms",
@@ -506,7 +820,9 @@
     "tools": [],
     "deliverables": [],
     "visualization": "",
-    "skills": []
+    "skills": [],
+    "projectType": "Banking and finance",
+    "status": 1
   },
   {
     "id": "beasiswa",
@@ -528,7 +844,9 @@
     "tools": [],
     "deliverables": [],
     "visualization": "",
-    "skills": []
+    "skills": [],
+    "projectType": "Banking and finance",
+    "status": 1
   },
   {
     "id": "integrasi-data-karyawan-hris-x-mekaar-digi",
@@ -567,7 +885,9 @@
       "regression testing",
       "defect management",
       "test reporting"
-    ]
+    ],
+    "projectType": "Enterprise integration",
+    "status": 1
   },
   {
     "id": "slik-ojk-automated-reporting",
@@ -606,7 +926,9 @@
       "regression testing",
       "defect management",
       "test reporting"
-    ]
+    ],
+    "projectType": "Banking and finance",
+    "status": 1
   },
   {
     "id": "digital-accounting-rekonsiliasi-rak-fase-3",
@@ -645,7 +967,9 @@
       "regression testing",
       "defect management",
       "test reporting"
-    ]
+    ],
+    "projectType": "Banking and finance",
+    "status": 1
   },
   {
     "id": "pengkinian-data-nasabah-mekar-digi-x-brnet",
@@ -684,7 +1008,9 @@
       "regression testing",
       "defect management",
       "test reporting"
-    ]
+    ],
+    "projectType": "Enterprise integration",
+    "status": 1
   },
   {
     "id": "integrated-accounting-esb-x-oracle-phase-1",
@@ -723,7 +1049,9 @@
       "regression testing",
       "defect management",
       "test reporting"
-    ]
+    ],
+    "projectType": "Enterprise integration",
+    "status": 1
   },
   {
     "id": "enhancement-recoll-phase-2",
@@ -763,7 +1091,9 @@
       "regression testing",
       "defect management",
       "test reporting"
-    ]
+    ],
+    "projectType": "Banking and finance",
+    "status": 1
   },
   {
     "id": "peniriman-data-nasabah-mekaar-untuk-keperluan-integrasi-sapa-umkm-kementrian-umkm",
@@ -803,7 +1133,9 @@
       "regression testing",
       "defect management",
       "test reporting"
-    ]
+    ],
+    "projectType": "Enterprise integration",
+    "status": 1
   },
   {
     "id": "mutasi-rekening-bri-cms-x-brnet",
@@ -843,7 +1175,9 @@
       "regression testing",
       "defect management",
       "test reporting"
-    ]
+    ],
+    "projectType": "Enterprise integration",
+    "status": 1
   },
   {
     "id": "enhancement-recoll-phase-3",
@@ -883,7 +1217,9 @@
       "regression testing",
       "defect management",
       "test reporting"
-    ]
+    ],
+    "projectType": "Banking and finance",
+    "status": 1
   },
   {
     "id": "integrated-accounting-esb-x-oracle-phase-2",
@@ -922,7 +1258,9 @@
       "regression testing",
       "defect management",
       "test reporting"
-    ]
+    ],
+    "projectType": "Enterprise integration",
+    "status": 1
   },
   {
     "id": "mekar-tumbuh-perubahan-biaya-layanan",
@@ -961,7 +1299,9 @@
       "regression testing",
       "defect management",
       "test reporting"
-    ]
+    ],
+    "projectType": "Banking and finance",
+    "status": 1
   },
   {
     "id": "integrasi-ebs-oracle-x-sipadu",
@@ -1004,7 +1344,9 @@
       "regression testing",
       "defect management",
       "test reporting"
-    ]
+    ],
+    "projectType": "Enterprise integration",
+    "status": 1
   },
   {
     "id": "digital-accounting-rekonsiliasi-rak-fase-4",
@@ -1043,7 +1385,9 @@
       "regression testing",
       "defect management",
       "test reporting"
-    ]
+    ],
+    "projectType": "Banking and finance",
+    "status": 1
   },
   {
     "id": "warung-mekar-penambahan-parameter-validasi-ketua-kelompok",
@@ -1083,7 +1427,9 @@
       "regression testing",
       "defect management",
       "test reporting"
-    ]
+    ],
+    "projectType": "Banking and finance",
+    "status": 1
   },
   {
     "id": "transfer-rp1-bri-dormant",
@@ -1122,7 +1468,9 @@
       "regression testing",
       "defect management",
       "test reporting"
-    ]
+    ],
+    "projectType": "Banking and finance",
+    "status": 1
   },
   {
     "id": "esb-portal-fase-1",
@@ -1162,7 +1510,9 @@
       "regression testing",
       "defect management",
       "test reporting"
-    ]
+    ],
+    "projectType": "Enterprise integration",
+    "status": 1
   },
   {
     "id": "sinkronisasi-data-dengan-dukcapil",
@@ -1203,6 +1553,8 @@
       "regression testing",
       "defect management",
       "test reporting"
-    ]
+    ],
+    "projectType": "Enterprise integration",
+    "status": 1
   }
 ]
